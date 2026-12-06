@@ -1,0 +1,108 @@
+{
+  "legislative_session": "153",
+  "identifier": "HB 401",
+  "title": "AN ACT TO AMEND TITLE 4 OF THE DELAWARE CODE RELATING TO THE REGULATION OF HEMP PRODUCTS.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "synopsis",
+      "abstract": "House Substitute No. 2 for House Bill No. 401 establishes \"The Delaware Hemp Regulation Act\" under Title 4 of the Delaware Code to create a comprehensive regulatory framework for the sale, distribution, and consumption of hemp-derived cannabinoid products (HDCPs) in the State. It authorizes the Office of the Marijuana Commissioner (OMC) to issue retail licenses for off-premises consumption of HDCPs. The Act implements age-verification requirements, limiting access to individuals 21 years of age or older, and mandates security and zoning standards for all licensed premises. Furthermore, it requires all HDCPs to undergo potency and contaminant testing by accredited laboratories and establishes strict labeling requirements to prevent products from appealing to children. To ensure compliance, the Act empowers the Division of Alcohol and Tobacco Enforcement (DATE) and the OMC to conduct inspections and provides for the immediate embargo or destruction of noncompliant products. This Act imposes a 6% excise tax on the retail sales of all HDCPs. The Act takes effect immediately and must be implemented within one year of enactment or upon the publication of final regulations by the OMC. \r\nThis Act requires a greater than majority vote for passage because \u00a7 11 of Article VIII of the Delaware Constitution requires the affirmative vote of three-fifths of the members elected to each house of the General Assembly to impose or levy a tax or license fee. \r\nHouse Substitute No. 2 for House Bill No. 401 incorporates all of the changes from House Substitute No. 1 and House Amendment No. 1 to House Substitute No. 1:  (1) restricts the servings per container to 10; (2) prohibits the display of graffiti, cartoon and animal references, and bubble letters on the exterior of HDCP retailers; (3) increases the license cost to $15,000; (4) strikes language referencing local control: (5) requires out-of-state manufacturers to have a Delaware business license; (6) adds a minimum distance requirement between HDCP retail establishments; (7) adjusts the showing an HDCP must make regarding for how long and how much of their business has been in HDCP retail prior to this Act; (8) adds explicit administrative enforcement authority for DATE; (9) adds language requiring a national background check in addition to a Delaware background check; (10) adds a new section to address Division of Revenue enforcement powers and collection authority; (11) specifies that HDCPS must be tested by an accredited lab that has not been specifically disapproved by DATE; (12) raises the retail tax rate from 6 to 9%; (13) specifies that tax receipts under this Act will be held separately from other State funds; and (14) specifies that the Act will sunset on the effective date of a certain amendment to Section 297A of the Agricultural Marketing Act of 1946.\r\nHouse Substitute No. 2 also provides that all start-up and first year costs for the implementation of the Delaware Hemp Regulation Act will be drawn from the Marijuana Regulation Fund. Likewise, revenues collected under this Act will be deposited into the Marijuana Regulation Fund to cover the costs and expenses of Division of Revenue, Office of the Marijuana Commissioner, and the Division of Alcohol and Tobacco Enforcement related to this chapter. Under existing statutory language, revenue in the Marijuana Regulation Fund that exceeds certain operation expenses and other statutory purposes reverts to the General Fund."
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "short title",
+      "title": "DE Hemp Regulation Act/Establish"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-de-153-hb401"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced",
+      "date": "2026-06-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-27T16:11:30Z"
+      }
+    },
+    {
+      "description": "Out of Committee",
+      "date": "2026-06-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-27T16:11:30Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sean M. Lynn",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Sean M. Lynn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Claire Snyder-Hall",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Claire Snyder-Hall\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143679&legislationTypeId=6&docTypeId=2&legislationName=HS2forHB401",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=143679&legislationTypeId=6&docTypeId=2&legislationName=HS2forHB401",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://legis.delaware.gov/BillDetail?LegislationId=143679",
+      "note": "text/html"
+    }
+  ],
+  "extras": {
+    "substitute": "HS 2"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:de/government",
+    "name": "Delaware",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:de"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-08-27T16:11:30Z",
+    "text_extraction_latest_update": "2026-08-27T16:13:10.574385Z"
+  }
+}
