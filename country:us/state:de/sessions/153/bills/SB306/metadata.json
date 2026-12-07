@@ -185,31 +185,46 @@
     },
     {
       "name": "Claire Snyder-Hall",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Claire Snyder-Hall\"}",
       "organization_id": null
     },
     {
-      "name": "Stell Parker Selby",
-      "classification": "primary",
+      "name": "Alonna Berry",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Stell Parker Selby\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Alonna Berry\"}",
       "organization_id": null
     },
     {
-      "name": "Bryant L. Richardson",
-      "classification": "primary",
+      "name": "Frank Burns",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bryant L. Richardson\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Frank Burns\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143231&legislationTypeId=1&docTypeId=2&legislationName=SB306",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=143231&legislationTypeId=1&docTypeId=2&legislationName=SB306",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "HA 1 to SB 306",
       "links": [
@@ -223,7 +238,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [],

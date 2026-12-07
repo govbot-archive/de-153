@@ -73,56 +73,80 @@
       "organization_id": null
     },
     {
-      "name": "Stell Parker Selby",
-      "classification": "primary",
+      "name": "Alonna Berry",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Stell Parker Selby\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Alonna Berry\"}",
       "organization_id": null
     },
     {
       "name": "Richard G. Collins",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Richard G. Collins\"}",
       "organization_id": null
     },
     {
       "name": "Ronald E. Gray",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ronald E. Gray\"}",
       "organization_id": null
     },
     {
-      "name": "John \"Jack\" Walsh",
-      "classification": "primary",
+      "name": "Kevin S Hensley",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"John \\\"Jack\\\" Walsh\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kevin S Hensley\"}",
       "organization_id": null
     },
     {
       "name": "Jesse R. Vanderwende",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jesse R. Vanderwende\"}",
       "organization_id": null
     },
     {
-      "name": "Brian Pettyjohn",
-      "classification": "primary",
+      "name": "John \"Jack\" Walsh",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"John \\\"Jack\\\" Walsh\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brian Pettyjohn",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Brian Pettyjohn\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143668&legislationTypeId=3&docTypeId=2&legislationName=HCR158",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=143668&legislationTypeId=3&docTypeId=2&legislationName=HCR158",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

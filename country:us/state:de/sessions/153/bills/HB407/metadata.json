@@ -162,96 +162,127 @@
       "organization_id": null
     },
     {
-      "name": "Melanie Ross Levin",
-      "classification": "primary",
+      "name": "Stephanie L. Hansen",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Melanie Ross Levin\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Stephanie L. Hansen\"}",
       "organization_id": null
     },
     {
-      "name": "Bryant L. Richardson",
-      "classification": "primary",
+      "name": "Frank Burns",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bryant L. Richardson\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Frank Burns\"}",
       "organization_id": null
     },
     {
       "name": "Ronald E. Gray",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ronald E. Gray\"}",
       "organization_id": null
     },
     {
-      "name": "Laura V. Sturgeon",
-      "classification": "primary",
+      "name": "Jeff Hilovsky",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Laura V. Sturgeon\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeff Hilovsky\"}",
       "organization_id": null
     },
     {
-      "name": "Ray Seigfried",
-      "classification": "primary",
+      "name": "Kendra Johnson",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Ray Seigfried\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kendra Johnson\"}",
       "organization_id": null
     },
     {
       "name": "Eric Morrison",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Eric Morrison\"}",
       "organization_id": null
     },
     {
-      "name": "David L. Wilson",
-      "classification": "primary",
+      "name": "Sophie Phillips",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"David L. Wilson\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Sophie Phillips\"}",
       "organization_id": null
     },
     {
       "name": "Claire Snyder-Hall",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Claire Snyder-Hall\"}",
       "organization_id": null
     },
     {
-      "name": "Bryan Townsend",
-      "classification": "primary",
+      "name": "Jeffrey N. Spiegelman",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bryan Townsend\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeffrey N. Spiegelman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Larry Lambert",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Larry Lambert\"}",
       "organization_id": null
     },
     {
       "name": "Spiros Mantzavinos",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Spiros Mantzavinos\"}",
       "organization_id": null
     },
     {
       "name": "Trey Paradee",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Trey Paradee\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ray Seigfried",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Ray Seigfried\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143526&legislationTypeId=6&docTypeId=2&legislationName=HS1forHB407",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=143526&legislationTypeId=6&docTypeId=2&legislationName=HS1forHB407",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "HA 1 to HS 1 for HB 407",
       "links": [
@@ -265,7 +296,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [],

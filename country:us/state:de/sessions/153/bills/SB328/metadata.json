@@ -148,50 +148,75 @@
       "organization_id": null
     },
     {
-      "name": "Brian Pettyjohn",
-      "classification": "primary",
+      "name": "Kimberly Williams",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Brian Pettyjohn\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kimberly Williams\"}",
       "organization_id": null
     },
     {
-      "name": "Stell Parker Selby",
-      "classification": "primary",
+      "name": "Alonna Berry",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Stell Parker Selby\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Alonna Berry\"}",
       "organization_id": null
     },
     {
-      "name": "Marie Pinkney",
-      "classification": "primary",
+      "name": "DeShanna U Neal",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Marie Pinkney\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"DeShanna U Neal\"}",
       "organization_id": null
     },
     {
       "name": "Josue O Ortega",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Josue O Ortega\"}",
       "organization_id": null
     },
     {
-      "name": "Dave G. Lawson",
-      "classification": "primary",
+      "name": "Kamela T Smith",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Dave G. Lawson\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kamela T Smith\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143368&legislationTypeId=1&docTypeId=2&legislationName=SB328",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=143368&legislationTypeId=1&docTypeId=2&legislationName=SB328",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "The Laws of Delaware",
+      "citation": "Volume 85 Chapter 364",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": "https://legis.delaware.gov/SessionLaws/Chapter/GetPdfDocument?fileAttachmentId=657914"
+    }
+  ],
   "sources": [
     {
       "url": "https://legis.delaware.gov/BillDetail?LegislationId=143368",

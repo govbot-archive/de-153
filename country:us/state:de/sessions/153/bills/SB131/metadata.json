@@ -167,63 +167,79 @@
     },
     {
       "name": "Bryan Townsend",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bryan Townsend\"}",
       "organization_id": null
     },
     {
       "name": "Kerri Evelyn Harris",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kerri Evelyn Harris\"}",
       "organization_id": null
     },
     {
-      "name": "Franklin D. Cooke",
-      "classification": "primary",
+      "name": "Eric Buckson",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Franklin D. Cooke\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Eric Buckson\"}",
       "organization_id": null
     },
     {
-      "name": "Melanie Ross Levin",
-      "classification": "primary",
+      "name": "Stephanie L. Hansen",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Melanie Ross Levin\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Stephanie L. Hansen\"}",
       "organization_id": null
     },
     {
       "name": "Nicole Poore",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nicole Poore\"}",
       "organization_id": null
     },
     {
       "name": "Ray Seigfried",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Ray Seigfried\"}",
       "organization_id": null
     },
     {
       "name": "David L. Wilson",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"David L. Wilson\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=142237&legislationTypeId=1&docTypeId=2&legislationName=SB131",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=142237&legislationTypeId=1&docTypeId=2&legislationName=SB131",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [
     {

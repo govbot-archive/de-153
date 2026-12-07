@@ -147,39 +147,55 @@
     },
     {
       "name": "Kerri Evelyn Harris",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kerri Evelyn Harris\"}",
       "organization_id": null
     },
     {
       "name": "Michael F. Smith",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Michael F. Smith\"}",
       "organization_id": null
     },
     {
-      "name": "Sarah McBride",
-      "classification": "primary",
+      "name": "Daniel Cruce",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Sarah McBride\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Daniel Cruce\"}",
       "organization_id": null
     },
     {
-      "name": "Spiros Mantzavinos",
-      "classification": "primary",
+      "name": "Larry Lambert",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Spiros Mantzavinos\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Larry Lambert\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143550&legislationTypeId=6&docTypeId=2&legislationName=SS1forSB342",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=143550&legislationTypeId=6&docTypeId=2&legislationName=SS1forSB342",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [
     {
@@ -188,7 +204,7 @@
       "citation_type": "chapter",
       "effective": null,
       "expires": null,
-      "url": null
+      "url": "https://legis.delaware.gov/SessionLaws/Chapter/GetPdfDocument?fileAttachmentId=657833"
     }
   ],
   "sources": [

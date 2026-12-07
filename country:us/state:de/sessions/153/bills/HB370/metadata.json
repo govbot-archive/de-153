@@ -146,168 +146,207 @@
       "organization_id": null
     },
     {
-      "name": "Trey Paradee",
-      "classification": "primary",
+      "name": "Melissa Minor-Brown",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Trey Paradee\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Melissa Minor-Brown\"}",
       "organization_id": null
     },
     {
       "name": "Edward S. Osienski",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Edward S. Osienski\"}",
       "organization_id": null
     },
     {
       "name": "Timothy D. Dukes",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Timothy D. Dukes\"}",
       "organization_id": null
     },
     {
-      "name": "Bryan Townsend",
-      "classification": "primary",
+      "name": "Jeffrey N. Spiegelman",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bryan Townsend\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeffrey N. Spiegelman\"}",
       "organization_id": null
     },
     {
       "name": "David P. Sokola",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"David P. Sokola\"}",
       "organization_id": null
     },
     {
-      "name": "Josue O Ortega",
-      "classification": "primary",
+      "name": "Bryan Townsend",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Josue O Ortega\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bryan Townsend\"}",
       "organization_id": null
     },
     {
-      "name": "Stell Parker Selby",
-      "classification": "primary",
+      "name": "S. Elizabeth Lockman",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Stell Parker Selby\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"S. Elizabeth Lockman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gerald W. Hocker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Gerald W. Hocker\"}",
       "organization_id": null
     },
     {
       "name": "Brian Pettyjohn",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Brian Pettyjohn\"}",
       "organization_id": null
     },
     {
-      "name": "Bryant L. Richardson",
-      "classification": "primary",
+      "name": "Alonna Berry",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bryant L. Richardson\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Alonna Berry\"}",
       "organization_id": null
     },
     {
-      "name": "Sarah McBride",
-      "classification": "primary",
+      "name": "Frank Burns",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Sarah McBride\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Frank Burns\"}",
       "organization_id": null
     },
     {
-      "name": "Laura V. Sturgeon",
-      "classification": "primary",
+      "name": "Nnamdi O. Chukwuocha",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Laura V. Sturgeon\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nnamdi O. Chukwuocha\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jeff Hilovsky",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeff Hilovsky\"}",
       "organization_id": null
     },
     {
       "name": "Eric Morrison",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Eric Morrison\"}",
       "organization_id": null
     },
     {
       "name": "Cyndie Romer",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Cyndie Romer\"}",
       "organization_id": null
     },
     {
       "name": "Jesse R. Vanderwende",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jesse R. Vanderwende\"}",
       "organization_id": null
     },
     {
       "name": "Mara Gorman",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mara Gorman\"}",
       "organization_id": null
     },
     {
-      "name": "Franklin D. Cooke",
-      "classification": "primary",
+      "name": "Eric Buckson",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Franklin D. Cooke\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Eric Buckson\"}",
       "organization_id": null
     },
     {
-      "name": "Melanie Ross Levin",
-      "classification": "primary",
+      "name": "Stephanie L. Hansen",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Melanie Ross Levin\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Stephanie L. Hansen\"}",
       "organization_id": null
     },
     {
       "name": "Dave G. Lawson",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Dave G. Lawson\"}",
       "organization_id": null
     },
     {
-      "name": "John \"Jack\" Walsh",
-      "classification": "primary",
+      "name": "Bryant L. Richardson",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bryant L. Richardson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John \"Jack\" Walsh",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"John \\\"Jack\\\" Walsh\"}",
       "organization_id": null
     },
     {
       "name": "David L. Wilson",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"David L. Wilson\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143141&legislationTypeId=6&docTypeId=2&legislationName=HS1forHB370",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=143141&legislationTypeId=6&docTypeId=2&legislationName=HS1forHB370",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "HA 1 to HS 1 for HB 370",
       "links": [
@@ -321,7 +360,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [],

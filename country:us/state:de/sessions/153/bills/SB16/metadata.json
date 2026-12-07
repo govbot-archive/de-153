@@ -209,47 +209,62 @@
     },
     {
       "name": "Brian Pettyjohn",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Brian Pettyjohn\"}",
       "organization_id": null
     },
     {
       "name": "William Bush",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"William Bush\"}",
       "organization_id": null
     },
     {
-      "name": "Bryan Townsend",
-      "classification": "primary",
+      "name": "Jeffrey N. Spiegelman",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bryan Townsend\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeffrey N. Spiegelman\"}",
       "organization_id": null
     },
     {
       "name": "William J. Carson",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"William J. Carson\"}",
       "organization_id": null
     },
     {
       "name": "Daniel B. Short",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Daniel B. Short\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143126&legislationTypeId=6&docTypeId=2&legislationName=SS1forSB16",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=143126&legislationTypeId=6&docTypeId=2&legislationName=SS1forSB16",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "SA 1 to SS 1 for SB 16",
       "links": [
@@ -263,7 +278,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [
@@ -286,7 +301,7 @@
       "citation_type": "chapter",
       "effective": null,
       "expires": null,
-      "url": null
+      "url": "https://legis.delaware.gov/SessionLaws/Chapter/GetPdfDocument?fileAttachmentId=657837"
     }
   ],
   "sources": [

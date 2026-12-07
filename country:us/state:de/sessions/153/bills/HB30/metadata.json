@@ -149,47 +149,63 @@
     },
     {
       "name": "Russell Huxtable",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Russell Huxtable\"}",
       "organization_id": null
     },
     {
-      "name": "Marie Pinkney",
-      "classification": "primary",
+      "name": "DeShanna U Neal",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Marie Pinkney\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"DeShanna U Neal\"}",
       "organization_id": null
     },
     {
-      "name": "Melanie Ross Levin",
-      "classification": "primary",
+      "name": "Stephanie L. Hansen",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Melanie Ross Levin\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Stephanie L. Hansen\"}",
       "organization_id": null
     },
     {
       "name": "John \"Jack\" Walsh",
-      "classification": "primary",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
+      "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"John \\\"Jack\\\" Walsh\"}",
       "organization_id": null
     },
     {
-      "name": "Stell Parker Selby",
-      "classification": "primary",
+      "name": "Gerald W. Hocker",
+      "classification": "cosponsor",
       "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Stell Parker Selby\"}",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Gerald W. Hocker\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=141732&legislationTypeId=1&docTypeId=2&legislationName=HB30",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=141732&legislationTypeId=1&docTypeId=2&legislationName=HB30",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [
     {

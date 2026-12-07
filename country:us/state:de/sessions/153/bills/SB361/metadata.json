@@ -1,0 +1,89 @@
+{
+  "legislative_session": "153",
+  "identifier": "SB 361",
+  "title": "AN ACT TO AMEND TITLE 29 OF THE DELAWARE CODE RELATING TO THE STATE EMPLOYEE BENEFITS COMMITTEE.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "synopsis",
+      "abstract": "This Act restructures the State Employee Benefits Committee into the State Employee Benefits Council and establishes 3 specialized working committees to assist the Council in managing contracted health services for State employees and eligible pensioners: the Clinical Evaluation Working Committee, the Policy and Planning Working Committee, and the Financial Evaluation Working Committee.\r\nThis Act outlines the composition and statutory duties of each working committee to increase transparency, reduce costs, and improve the value of the State's health-care insurance plan. It grants all working committees the shared authority to establish quality metrics, enter into confidentiality agreements with pharmacy benefits managers, and request audits to determine the actual cost of pharmaceuticals to the State.\r\nAdditionally, the Clinical Evaluation Working Committee is tasked with drafting health service agreements and managing the formulary. The Policy and Planning Working Committee is responsible for creating financial models using reference based pricing from Medicare reimbursement rates as a benchmark and requiring comprehensive financial disclosures from pharmacy benefits managers. The Financial Evaluation Working Committee is established to assess the financial implications of health policy and advise the Council.\r\nFinally, this Act mandates strict independence requirements for individuals or entities contracted to perform audits or reviews, establishes statutory definitions for key pharmacy pricing terms, and eliminates the Retiree Healthcare Benefits Advisory Subcommittee. This Act is effective January 1, 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-de-153-sb361"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and Assigned to Executive Committee in Senate",
+      "date": "2026-10-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Executive",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Executive\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:43Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ray Seigfried",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Ray Seigfried\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143695&legislationTypeId=1&docTypeId=2&legislationName=SB361",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?legislationId=143695&legislationTypeId=1&docTypeId=2&legislationName=SB361",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://legis.delaware.gov/BillDetail?LegislationId=143695",
+      "note": "text/html"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:de/government",
+    "name": "Delaware",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:de"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-07T16:35:43Z"
+  }
+}
