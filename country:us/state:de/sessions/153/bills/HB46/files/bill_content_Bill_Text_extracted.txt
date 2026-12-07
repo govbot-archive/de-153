@@ -1,0 +1,204 @@
+Title: 
+Official Title: 
+Source: versions - Bill Text
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SPONSOR: R ep. Shupe & Sen. Buckson
+Reps. Collins, Yearick, Hilovsky; Sens. Hocker,
+Lawson, Richardson
+HOUSE OF REPRESENTATIVES
+153rd GENERAL ASSEMBLY
+HOUSE SUBSTITUTE NO. 1
+FOR
+HOUSE BILL NO. 46
+AN ACT TO AMEND TITLE 24 OF THE DELAWARE CODE RELATING TO PARENTAL CONSENT FOR MINORS
+SEEKING AN ABORTION.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+1 Section 1. Amend Subchapter VIII, Chapter 17, Title 24 of the Delaware Code by making deletions as shown
+2 by strike through and insertions as shown by underline as follows:
+3 Subchapter VIII. Parental Notice of Consent to Abortion Act
+4 § 1780. Short title.
+5 This subchapter shall be known and may be cited as the “Parental Notice of Consent to Abortion Act.”
+6 § 1782. Definitions.
+7 For purposes of this subchapter, the following definitions will apply.
+8 (1) “Abortion” means the use of any instrument, medicine, drug or any other substance or device to terminate
+9 the pregnancy of a woman known to be pregnant, with an intention other than to increase the probability of a live birth,
+10 to preserve the life or health of the child after live birth, or to remove a dead fetus.
+11 (2) “Coercion” means restraining or dominating the choice of a minor female by force, threat of force, or
+12 deprivation of food and shelter.
+13 (3) “Emancipated minor” means any minor female who is or has been married or has, by court order or
+14 otherwise, been freed from the care, custody and control of her parents or any other legal guardian.
+15 (4) “Licensed mental health professional” means a person licensed under the Division of Professional
+16 Regulation of the State as a:
+17 (a) Psychiatrist;
+18 (b) Psychologist; or
+HR : RTA : AFJ Page 1 of 7 Released: 03/18/2025 10:10 AM
+0801530061
+
+19 (c) Licensed professional counselor of mental health.
+20 (5) “Medical emergency” means that condition which, on the basis of the physician or other medically
+21 authorized person’s good faith clinical judgment, so complicates the medical condition of the pregnant minor as to
+22 necessitate the immediate abortion of her pregnancy to avert her death or for which delay will create serious risk of
+23 substantial and irreversible impairment of a major bodily function.
+24 (6) “Minor” means a female person under the age of 16.
+25 (7) “Neglect” means the minor has been subjected to neglect or the failure of the parents or guardians to
+26 provide proper care, support, or supervision, making parental consent inappropriate or harmful.
+27 (8) “Abuse” means the minor has experienced physical, emotional, or sexual abuse by a parent, guardian, or
+28 other family member, creating a situation where obtaining parental consent would put the minor at risk of further harm.
+29 §1783. Notice Parental Consent Required
+30 No physician or other medically authorized person shall perform an abortion upon an unemancipated minor
+31 until complying with the following notification provisions for obtaining written parental consent:
+32 (1) No physician or other medically authorized person shall perform an abortion upon an unemancipated
+33 minor unless the physician, medically authorized person, or an agent of the physician or of the medically authorized
+34 person has given at least 24 hours actual notice to received written consent from one or both parents (either custodial
+35 or noncustodial), or legal guardian., a grandparent, a licensed mental health professional (who shall not be an employee
+36 or under contract to an abortion provider except employees or contractors of an acute care hospital) or to the legal
+37 guardian of the pregnant minor of the intention to perform the abortion. This consent must be obtained at least 24
+38 hours before the abortion is performed. , or unless the physician, medically authorized person, or an agent of the
+39 physician or of the medically authorized person has received a written statement or oral communication from another
+40 physician or medically authorized person, hereinafter called the “referring physician or medically authorized person,”
+41 certifying that the referring physician or medically authorized person has given such notice. If the person contacted
+42 pursuant to this subsection is not the parent or guardian, the person so contacted must explain to the minor the options
+43 available to her include adoption, abortion and full-term pregnancy, and must agree that it is in the best interest of the
+44 minor that a waiver of the parental notice requirement be granted. Any licensed mental health professional so contacted
+45 shall certify that the professional has performed an assessment of the specific factors and circumstances of the minor
+46 subject to the evaluation including but not limited to the age and family circumstances of the minor and the long-term
+47 and short-term consequences to the minor of termination or continuation of the pregnancy.
+HR : : AFJ Page 2 of 7 Draft: 03/17/2025 10:04 AM
+0801530056
+
+48 a. No physician or other abortion provider shall charge a referral fee to a person authorized under this section
+49 to receive notice give consent; nor shall a person authorized under this section to receive notice give consent charge a
+50 referral fee to a physician or other abortion provider.
+51 b. Nothing in this section shall affect the obligations of a person pursuant to other provisions of this Code to
+52 report instances of child abuse to the appropriate government agencies.
+53 (2) The written consent form shall include the following information:
+54 (a) The name of the minor;
+55 (b) The name and signature of the consenting parent or guardian;
+56 (c) The name and signature of the attending physician;
+57 (d) A statement indicating that the parent or guardian understands the nature of the procedure and consents
+58 voluntarily.
+59 (2) (3) In cases where obtaining parental consent is not possible or is deemed inappropriate due to relevant
+60 proof of abuse or neglect, a A minor may petition the Family Court (“Court”) of any county of this State for a waiver
+61 of the notice parental consent requirement of this section pursuant to the procedures of § 1784 of this title. A physician
+62 who has received a copy of a court order granting a waiver application under § 1784 of this title shall not, at any time,
+63 give notice of the minor’s abortion to any person without the minor’s written permission..
+64 § 1784. Application for waiver of parental notice consent requirement; grounds; timeliness of decision;
+65 notice of decision; appeals; costs.
+66 (a) The Court shall consider waiving the notice parental consent requirement of § 1783 of this title upon the
+67 proper application of a minor. The application shall be in writing, signed by the minor, and verified by her oath or
+68 affirmation before a person authorized to perform notarial acts. It shall designate:
+69 (1) The minor’s name and residence address;
+70 (2) A mailing address where the Court’s order may be sent and a telephone number where messages for the
+71 minor may be left;
+72 (3) That the minor is pregnant;
+73 (4) That the minor desires to obtain an abortion;
+74 (5) Each person for whom the notice parental consent requirement is sought to be waived; and
+HR : : AFJ Page 3 of 7 Draft: 03/17/2025 10:04 AM
+0801530056
+
+75 (6) The particular facts and circumstances which indicate that the minor is mature and well-informed enough
+76 to make the abortion decision on her own and/or that it is in the best interest of the minor that notification the parental
+77 consent requirement pursuant to § 1783 of this title be waived.
+78 (b) The Court, by a judge, shall grant the written application for a waiver if the facts recited in the application
+79 establish that the minor is mature and well-informed enough to make the abortion decision on her own or that it is in
+80 the best interest of the minor that notification pursuant to § 1783 of this title be waived. The Court shall presume that
+81 married parents not separated and grandparents are complete confidants, such that, on application to waive the notice
+82 requirement as to either, grounds to waive the notice requirement as to one parent or grandparent shall constitute
+83 grounds to waive the notice requirement as to the spouse thereof.
+84 (b) The Court shall, by a judge, grant the written application for a waiver of parental consent if it finds, by
+85 clear and convincing evidence, that:
+86 (1) The minor is mature and well-informed enough to make the abortion decision independently; or
+87 (2) Obtaining parental consent is not in the best interest of the minor, such as in cases of abuse, neglect, or
+88 coercion.
+89 (c) If the Court fails to rule within 5 calendar days of the time of the filing of the written application, the
+90 application shall be deemed granted; in which case, on the sixth day, the Court shall issue an order stating that the
+91 application is deemed granted.
+92 (d) The Court shall mail 3 copies of any order to the mailing address identified in the application on the day
+93 the order issues, shall attempt to notify the minor by telephone on the day the order issues, and if so requested, shall
+94 make copies of the order available at Court chambers for the minor.
+95 (e) An expedited appeal to the Supreme Court shall be available to any minor whose petition is denied by a
+96 judge of the Family Court. Notice of intent to appeal shall be given within 2 days of the receipt of actual notice of the
+97 denial of the petition. The Supreme Court shall advise the minor that she has a right to court-appointed counsel and
+98 shall provide her with such counsel upon request, at no cost to the minor. The Supreme Court shall expedite
+99 proceedings to the extent necessary and appropriate under the circumstances. The Supreme Court shall notify the
+100 minor of its decision consistent with subsection (d) of this section.
+101 (f) No court shall assess any fee or cost upon a minor for any proceeding under this section.
+HR : : AFJ Page 4 of 7 Draft: 03/17/2025 10:04 AM
+0801530056
+
+102 (g) Each Court shall provide by rule for the confidentiality of proceedings under this subchapter, but shall
+103 continue to initiate investigations into any allegations of past abuse where otherwise appropriate, without disclosing
+104 that an application under this subchapter was the source of the information prompting the investigation.
+105 § 1785. Short form of affidavit and application for waiver of parental notice consent requirement.
+106 The following shall be sufficient form of affidavit and application for waiver of parental notice consent
+107 requirement under this subchapter:
+IN THE FAMILY COURT OF THE STATE OF DELAWARE
+IN AND FOR (NAME OF COUNTY) COUNTY
+IN THE MATTER ) AFFIDAVIT AND
+) APPLICATION FOR
+(NAME OF MINOR WAIVER OF NOTICE PARENTAL
+)
+APPLICANT), CONSENT
+) OF
+) ABORTION
+STATE OF DELAWARE )
+)
+__________ COUNTY, SS: )
+108 BE IT REMEMBERED that on this ________ day of ________________ , A.D. ________ before me, (name
+109 of person authorized to perform notarial acts), personally appeared (name of minor applicant/affiant) who, being by
+110 me duly sworn or affirmed, depose and say:
+111 (1) That the minor applicant resides at (minor’s address);
+112 (2) That the Court may send its order to (mailing address designated by applicant minor) and leave telephone
+113 messages for the applicant minor at (phone number designated by applicant minor);
+114 (3) That the minor applicant is pregnant;
+115 (4) That the minor applicant desires to obtain an abortion;
+116 (5) That the minor applicant desires that the Court waive the notice parental consent requirement of § 1783
+117 of Title 24;
+HR : : AFJ Page 5 of 7 Draft: 03/17/2025 10:04 AM
+0801530056
+
+118 (6) That the minor applicant believes that she is mature and well-informed enough to make the abortion
+119 decision on her own and/or it would be in her best interest that a waiver of parental consent notice be granted because
+120 (state reasons why mature and well-informed enough and/or waiver of parental consent notice is in best interest based
+121 upon the applicant’s age and family circumstances and the long-term and short-term consequences to the applicant of
+122 termination or continuation of the pregnancy).
+123 WHEREFORE, this minor applicant intends to submit this affidavit and application for waiver of parental
+124 consent for notice of abortion to the Family Court, and pray that an order be issued waiving the notification parental
+125 consent requirement of § 1783 of Title 24 as to the following persons: (identify each such person).
+126 ________________
+127 Minor applicant/affiant
+128 SWORN TO or affirmed and subscribed before me by the minor applicant/affiant this ________ day of
+129 ________________ , A.D. ________ .
+130 ________________
+131 (Notary)
+132 § 1789A. Notice Parental Consent and avoidance of liability.
+133 In any prosecution pursuant to § 1789 of this title, the State shall prove beyond a reasonable doubt that the
+134 physician (or other medically authorized person) who performed the abortion did not have a good faith belief on that
+135 physician’s part that parental consent had been obtained. actual notice was given by such physician (or other medically
+136 authorized person), that physician’s agent, or the referring physician or another medically authorized person to a person
+137 listed in § 1783(1) of this title as qualified to receive notice. In any civil case, the plaintiff must prove the absence of
+138 such a good faith belief by clear and convincing evidence.
+139 § 1789B. Civil damages available.
+140 Failure to give notice obtain parental consent pursuant to the requirements of this subchapter is prima facie
+141 evidence of interference with family relations in appropriate civil actions. The law of this State shall not be construed
+142 to preclude the award of punitive damages in any civil action relevant to violations of this subchapter. Nothing in this
+143 subchapter shall be construed to limit the common law rights of parents.
+144 Section 2. Effective Date
+145 This Act shall take effect 30 days after its enactment into law.
+HR : : AFJ Page 6 of 7 Draft: 03/17/2025 10:04 AM
+0801530056
+
+SYNOPSIS
+Like House Bill 46, this Act ensures that no physician or medically authorized person shall perform an abortion
+upon a child under the age of 16 without having obtained parental consent, except in cases of medical emergency or if the
+Family Court adjudicates that the minor is mature and well-informed enough to make the decision independently, or
+obtaining parental consent is not in the best interest of the minor, such as in cases of abuse, neglect, or coercion.
+This Act differs from House Bill 46 by removing additional references to the former notice requirement in Chapter
+17, Subchapter VIII, of Title 24, and by clarifying that a legal guardian may grant the consent required by this Act.
+Page 7 of 7
+HD : KK : MAW Released: 05/05/2021 04:04 PM
+2141510257

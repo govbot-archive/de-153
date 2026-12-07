@@ -1,0 +1,8 @@
+Title: Legislation Document
+Official Title: 
+Source: versions - Bill Text
+Media Type: text/html
+
+================================================================================
+
+Legislation Document SPONSOR: Rep. Collins & Sen. Hocker Reps. Gray, Jones Giltner, Yearick; Sen. Wilson HOUSE OF REPRESENTATIVES 153rd GENERAL ASSEMBLY HOUSE BILL NO. 194 AN ACT TO AMEND TITLE 21 OF THE DELAWARE CODE RELATING TO INSPECTION OF MOTOR VEHICLES. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE: Section 1. Amend Chapter 21, Title 21 of the Delaware Code by making deletions as shown by strike through and insertions as shown by underline as follows: § 2148. Inspection of vehicles and on-board diagnostics trouble codes (DTC) The Department may not refuse to register or renew the registration of a vehicle if, upon inspection, the vehicle’s on-board diagnostics trouble code or DTC codes indicate the vehicle may have some non-emission related problem. SYNOPSIS This bill prohibits the Department of Transportation from refusing to register or renew the registration of a vehicle solely based upon the vehicle's computer codes indicating the vehicle may have some non-emission related problem.
