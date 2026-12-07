@@ -109,6 +109,7 @@
     "division_id": "ocd-division/country:us/state:de"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:44Z"
+    "logs_latest_update": "2026-12-07T16:35:44Z",
+    "text_extraction_latest_update": "2026-12-07T17:09:48.291115Z"
   }
 }

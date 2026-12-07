@@ -1,0 +1,8 @@
+Title: Legislation Document
+Official Title: 
+Source: versions - Bill Text
+Media Type: text/html
+
+================================================================================
+
+Legislation Document SPONSOR: Rep. Bush & Sen. Mantzavinos Sens. Seigfried, Walsh HOUSE OF REPRESENTATIVES 153rd GENERAL ASSEMBLY HOUSE BILL NO. 74 AN ACT TO AMEND TITLE 18 OF THE DELAWARE CODE RELATING TO INSURANCE EXAMINATIONS. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE: Section 1. Amend § 321, Title 18 of the Delaware Code by making deletions as shown by strike through and insertions as shown by underline as follows: § 321. Examination report. (h) No waiver of any applicable privilege or claim of confidentiality in the documents, materials, or information occurs as a result of disclosure to the Commissioner under this section. SYNOPSIS This Act provides that privilege between a policyholder or claimant and an insurance company is not waived simply because information is submitted by companies to the Insurance Commissioner, whether or not the information is redacted.
